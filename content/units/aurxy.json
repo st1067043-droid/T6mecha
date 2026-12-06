@@ -75,7 +75,7 @@
       "rotate": true,
       "rotateSpeed": 20,
       "shootCone": 360,
-      "shootSound": "spark",
+      "shootSound": "shootArc",
       "shootSoundVolume": 1.8,
       "inaccuracy": 18,
       "shoot": {
@@ -93,9 +93,9 @@
         "statusDuration": 30,
         "collidesAir": true,
         "collidesGround": true,
-        "hitSound": "spark",
+        "hitSound": "shootArc",
         "hitSoundVolume": 2.0,
-        "despawnSound": "spark",
+        "despawnSound": "shootArc",
         "despawnSoundVolume": 2.0,
         "hitEffect": "hitLancer"
       }
