@@ -5,7 +5,7 @@
   "speed": 0.20,
   "hitSize": 66,
   "rotateSpeed": 1.35,
-  "health": 45000,
+  "health": 65000,
   "armor": 24,
   "mechFrontSway": 2.6,
   "stepShake": 2.4,
