@@ -93,9 +93,7 @@
         "statusDuration": 30,
         "collidesAir": true,
         "collidesGround": true,
-        "hitSound": "shootArc",
-        "hitSoundVolume": 2.0,
-        "despawnSound": "shootArc",
+        "despawnSound": "spark",
         "despawnSoundVolume": 2.0,
         "hitEffect": "hitLancer"
       }
