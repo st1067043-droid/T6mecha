@@ -18,15 +18,15 @@
       "name": "diveody-cannon",
       "top": false,
       "flipSprite": true,
-      "x": 42,
+      "x": -42,
       "y": 4,
       "shootY": 22,
       "reload": 48,
       "recoil": 6,
       "shake": 5,
       "ejectEffect": "casing4",
-      "shootSound": "shootBig",
-      "shootSoundVolume": 1.4,
+      "shootSound": "shootReign",
+      "shootSoundVolume": 1.5,
       "shoot": {
         "shots": 1
       },
