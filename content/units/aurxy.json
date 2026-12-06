@@ -76,6 +76,7 @@
       "rotateSpeed": 20,
       "shootCone": 360,
       "shootSound": "spark",
+      "shootSoundVolume": 1.8,
       "inaccuracy": 18,
       "shoot": {
         "shots": 2,
