@@ -25,7 +25,8 @@
       "recoil": 5,
       "shake": 4,
       "ejectEffect": "casing4",
-      "shootSound": "bang",
+      "shootSound": "shootBig",
+      "shootSoundVolume": 1.3,
       "shoot": {
         "shots": 2,
         "shotDelay": 6
@@ -61,7 +62,8 @@
       "shake": 1.5,
       "rotate": true,
       "rotateSpeed": 2.5,
-      "shootSound": "missile",
+      "shootSound": "shootMissile",
+      "shootSoundVolume": 1.2,
       "shoot": {
         "shots": 4,
         "shotDelay": 4
