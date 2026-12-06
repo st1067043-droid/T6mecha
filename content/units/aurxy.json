@@ -34,8 +34,8 @@
       "reload": 280,
       "recoil": 0,
       "shake": 6,
-      "chargeSound": "lasercharge",
-      "shootSound": "laserblast",
+      "chargeSound": "chargeCorvus",
+      "shootSound": "shootCorvus",
       "shoot": {
         "firstShotDelay": 110
       },
