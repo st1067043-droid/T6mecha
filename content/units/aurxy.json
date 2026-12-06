@@ -34,8 +34,8 @@
       "reload": 280,
       "recoil": 0,
       "shake": 6,
-      "chargeSound": "aurxy-charge",
-      "shootSound": "aurxy-beam",
+      "chargeSound": "lasercharge",
+      "shootSound": "laserblast",
       "shoot": {
         "firstShotDelay": 110
       },
@@ -93,7 +93,7 @@
         "statusDuration": 30,
         "collidesAir": true,
         "collidesGround": true,
-        "hitSound": "aurxy-spark",
+        "hitSound": "spark",
         "hitSoundVolume": 2.0,
         "despawnSound": "aurxy-spark",
         "despawnSoundVolume": 2.0,
