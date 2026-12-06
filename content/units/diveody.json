@@ -21,7 +21,7 @@
       "x": 42,
       "y": 4,
       "shootY": 22,
-      "reload": 42,
+      "reload": 90,
       "recoil": 5,
       "shake": 4,
       "ejectEffect": "casing4",
