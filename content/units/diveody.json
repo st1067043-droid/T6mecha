@@ -32,8 +32,8 @@
       },
       "bullet": {
         "type": "BasicBulletType",
-        "speed": 10,
-        "lifetime": 28,
+        "speed": 5,
+        "lifetime": 70,
         "damage": 180,
         "splashDamage": 120,
         "splashDamageRadius": 28,
