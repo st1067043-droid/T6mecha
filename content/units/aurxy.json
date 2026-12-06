@@ -50,7 +50,6 @@
         "sideAngle": 20,
         "sideWidth": 1.5,
         "sideLength": 65,
-        "hitSound": "aurxy-beam",
         "hitSoundVolume": 2.0,
         "colors": [
           "368e5c66",
@@ -76,7 +75,7 @@
       "rotate": true,
       "rotateSpeed": 20,
       "shootCone": 360,
-      "shootSound": "aurxy-spark",
+      "shootSound": "spark",
       "inaccuracy": 18,
       "shoot": {
         "shots": 2,
@@ -95,7 +94,7 @@
         "collidesGround": true,
         "hitSound": "spark",
         "hitSoundVolume": 2.0,
-        "despawnSound": "aurxy-spark",
+        "despawnSound": "spark",
         "despawnSoundVolume": 2.0,
         "hitEffect": "hitLancer"
       }
