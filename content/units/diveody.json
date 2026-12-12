@@ -79,21 +79,21 @@
       "shootSound": "shootMissile",
       "shootSoundVolume": 1.2,
       "shoot": {
-        "shots": 4,
-        "shotDelay": 4
+        "shots": 8,
+        "shotDelay": 3
       },
       "inaccuracy": 8,
       "bullet": {
         "type": "MissileBulletType",
         "speed": 6.5,
         "lifetime": 42,
-        "damage": 95,
-        "splashDamage": 135,
+        "damage": 50,
+        "splashDamage": 65,
         "splashDamageRadius": 32,
         "homingPower": 0.08,
         "homingRange": 120,
-        "width": 10,
-        "height": 14,
+        "width": 5,
+        "height": 7,
         "weaveScale": 4,
         "weaveMag": 2,
         "trailColor": "cc5c2e",
